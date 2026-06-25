@@ -1,0 +1,14 @@
+# GitHub Pages configuration
+title: "Miguel Cubillos — Marketing Operations & RevOps"
+description: "HubSpot · Zapier · Automation · CRM · Paid Acquisition — case study portfolio"
+theme: jekyll-theme-cayman
+
+# Keep code fences as clean <code> blocks (no Rouge token spans) so the Mermaid
+# loader script can read the diagram source and render it on GitHub Pages.
+markdown: kramdown
+kramdown:
+  syntax_highlighter_opts:
+    disable: true
+
+# After enabling Pages (Settings → Pages → Deploy from branch → main → /root),
+# your site uses README.md as the home page.
